@@ -5,7 +5,7 @@
 
 10 years delivering .NET microservices platforms for international clients (US, Singapore, Japan, Malaysia). I lead teams, design architectures, and build custom CLIs and MCP servers to automate engineering workflows with Claude.
 
-**Stack:** C#/.NET Core · React · Angular · SQL Server · PostgreSQL · Redis · AWS · Docker · Rust · Golang · macOS/Linux · Vim
+**Stack:** C#/.NET Core · React · Angular · SQL Server · PostgreSQL · Redis · AWS · Docker · Rust · Golang · macOS/Linux · Neovim
 
 ## Selected projects
 

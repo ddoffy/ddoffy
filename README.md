@@ -10,8 +10,6 @@
 ## Selected projects
 
 - [**daps**](https://github.com/ddoffy/daps) – Rust CLI for AWS Parameter Store and Secrets Manager (interactive REPL and subcommands).
-- [**dup-cli**](https://github.com/ddoffy/dup-cli) – CLI that uploads multiple files in parallel.
-- [**rally-pr**](https://github.com/ddoffy/rally-pr) – Node.js CLI built on the Rally API.
 
 ## Find me
 
